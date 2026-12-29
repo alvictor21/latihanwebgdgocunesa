@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Firebase debug logs
+firebase-debug.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
